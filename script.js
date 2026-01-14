@@ -92,7 +92,7 @@ function renderFavoriteCards() {
 
 /* ========= 加载 CSV ========= */
 async function loadMods() {
-  const res = await fetch("./data/mods3.csv");
+  const res = await fetch("./data/mods.csv");
   const text = await res.text();
   mods = parseCSV(text);
   renderMods(mods);
